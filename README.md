@@ -86,6 +86,7 @@
 - [arXiv](https://arxiv.org?from=www.mlhub123.com): 康奈尔大学运营的学术预印本发布的平台
 - [Arxiv Sanity](http://www.arxiv-sanity.com/?from=www.mlhub123.com): 论文查询推荐
 - [bifrost](https://datasets.bifrost.ai/?from=www.mlhub123.com): 提供人物、自动驾驶汽车、零售、无人机等六大类别数据集检索
+- [BotsTest](https://botstest.com/): 查找具身智能模型、机器人学习数据集和评测基准，并浏览有来源链接的机器人规格
 - [connected papers](https://www.connectedpapers.com/?from=www.mlhub123.com): 用可视化的形式发现&浏览论文
 - [Hugging Face](https://huggingface.co/?from=www.mlhub123.com): 机器学习界的github，提供预训练模型和数据集等资源
 - [iData](https://www.cn-ki.net/?from=www.mlhub123.com): iData-知识检索
